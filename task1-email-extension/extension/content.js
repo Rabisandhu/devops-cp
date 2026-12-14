@@ -4,7 +4,7 @@
    extracts its text, sends it to the backend and renders the suggestion.
 -------------------------------------------------------------------*/
 
-const API_BASE = "http://localhost:8000";   // <-- change after deploying
+const API_BASE = "https://gmail-ai-reply-xkcu.onrender.com";   // <-- change after deploying
 
 let lastEmailFingerprint = null;
 
