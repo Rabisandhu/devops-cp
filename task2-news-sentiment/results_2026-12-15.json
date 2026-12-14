@@ -1,13 +1,13 @@
 {
   "date": "2026-12-15",
   "summary": {
-    "average": -0.0491,
+    "average": -0.0535,
     "positive": 5,
     "negative": 10,
-    "neutral": 15,
-    "total": 30,
-    "verdict": "NEUTRAL / MIXED - NO CLEAR SIGNAL",
-    "reason": "Positive and negative news roughly cancel out."
+    "neutral": 13,
+    "total": 28,
+    "verdict": "MILDLY NEGATIVE - PROCEED WITH CAUTION",
+    "reason": "Sentiment leans negative but the signal is weak."
   },
   "articles": [
     {
@@ -212,30 +212,6 @@
     },
     {
       "source": "Express Tribune",
-      "title": "Hyderabad Kingsmen sign Mitchell Marsh for PSL 12Updated 3 hours ago",
-      "summary": "",
-      "link": "https://tribune.com.pk/story/2645567/hyderabad-kingsmen-sign-mitchell-marsh-for-psl-12",
-      "score": 0.0,
-      "label": "Neutral"
-    },
-    {
-      "source": "Express Tribune",
-      "title": "Pakistan reach knockout stage of World Team Squash ChampionshipUpdated 3 hours ago",
-      "summary": "",
-      "link": "https://tribune.com.pk/story/2645568/pakistan-reach-knockout-stage-of-world-team-squash-championship",
-      "score": 0.0258,
-      "label": "Neutral"
-    },
-    {
-      "source": "Express Tribune",
-      "title": "Hasnain leads Pakistan Under-19 chargeUpdated 4 hours ago",
-      "summary": "",
-      "link": "https://tribune.com.pk/story/2645563/hasnain-leads-pakistans-charge",
-      "score": 0.0,
-      "label": "Neutral"
-    },
-    {
-      "source": "Express Tribune",
       "title": "Pakistan's consistent support for Palestine in a divided worldUpdated May 16, 2026",
       "summary": "",
       "link": "https://tribune.com.pk/story/2608498/pakistans-consistent-support-for-palestine-in-a-divided-world",
@@ -249,6 +225,14 @@
       "link": "https://tribune.com.pk/story/2604760/muzaffarabad-rally-a-show-of-strength-or-a-sign-of-ptis-declining-public-pull",
       "score": 0.7579,
       "label": "Positive"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "Cinematic sovereignty and the cognitive production of the enemyUpdated Apr 07, 2026",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2601376/cinematic-sovereignty-and-the-cognitive-production-of-the-enemy",
+      "score": 0.0,
+      "label": "Neutral"
     }
   ]
 }
