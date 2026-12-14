@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-15",
+  "summary": {
+    "average": -0.0491,
+    "positive": 5,
+    "negative": 10,
+    "neutral": 15,
+    "total": 30,
+    "verdict": "NEUTRAL / MIXED - NO CLEAR SIGNAL",
+    "reason": "Positive and negative news roughly cancel out."
+  },
+  "articles": [
+    {
+      "source": "Express Tribune",
+      "title": "Govt cuts petrol by Rs2, HSD by Rs5 per litre for Dec 15",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2645570/govt-cuts-petrol-by-rs2-hsd-by-rs5-per-litre-for-dec-15",
+      "score": -0.296,
+      "label": "Negative"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "SBP keeps policy rate unchanged at 12% in final monetary policy meeting of 2026",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2645541/sbp-keeps-policy-rate-unchanged-at-12-in-final-monetary-policy-meeting-of-2026",
+      "score": 0.0,
+      "label": "Neutral"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "PSX sheds 205 points amid lack of fresh triggers",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2645533/psx-stays-in-positive-territory-ahead-of-mpc-decision",
+      "score": 0.0,
+      "label": "Neutral"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "Oil rebounds from four-month lows on fear of more Houthi attacks",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2645522/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
+      "score": -0.8008,
+      "label": "Negative"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "GSP+ alone won't keep EU open",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2645424/gsp-alone-wont-keep-eu-open",
+      "score": -0.25,
+      "label": "Negative"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "Banking sector drives PSX losing streak",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2645272/banking-sector-drives-psx-losing-streak",
+      "score": -0.3818,
+      "label": "Negative"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "4 sectors picked for Portugal cooperation",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2645271/4-sectors-picked-for-portugal-cooperation",
+      "score": 0.0,
+      "label": "Neutral"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "Gold loses Rs11,500/tola despite global recovery",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2645139/gold-loses-rs11500tola-despite-global-recovery",
+      "score": -0.5727,
+      "label": "Negative"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "PSX ends flat owing to banking stocks",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2645137/psx-ends-flat-owing-to-banking-stocks",
+      "score": 0.0,
+      "label": "Neutral"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "EU's CBAM threatens competitiveness",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2645135/eus-cbam-threatens-competitiveness",
+      "score": -0.3818,
+      "label": "Negative"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "Bank stocks sell-off drags PSX below 171,000",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2644980/bank-stocks-sell-off-drags-psx-below-171000",
+      "score": -0.1779,
+      "label": "Negative"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "PSW to host SMElevate trade forum",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2645266/psw-to-host-smelevate-trade-forum",
+      "score": 0.0,
+      "label": "Neutral"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "K-P bars bureaucrats from self-promotion",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2645268/k-p-bars-bureaucrats-from-self-promotion",
+      "score": 0.0,
+      "label": "Neutral"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "Huawei signs three MoUs to boost AI, cybersecurity",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2645134/huawei-signs-three-mous-to-boost-ai-cybersecurity",
+      "score": 0.4019,
+      "label": "Positive"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "ADB eyes maritime cooperation",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2645138/adb-eyes-maritime-cooperation",
+      "score": 0.0,
+      "label": "Neutral"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "Gender equality vital for growth: minister",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2645140/gender-equality-vital-for-growth-minister",
+      "score": 0.6249,
+      "label": "Positive"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "Oil falls 6% after US vote, Netanyahu ouster",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2645142/oil-falls-6-after-us-vote-netanyahu-ouster",
+      "score": -0.4215,
+      "label": "Negative"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "Shrimp export target set at $107.5m",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2643213/shrimp-export-target-set-at-1075m",
+      "score": 0.0,
+      "label": "Neutral"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "Court issues notices to govt, other respondents",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2642553/court-issues-notices-to-govt-other-respondents",
+      "score": 0.0,
+      "label": "Neutral"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "Oil up 2% on mine strikes in Hormuz",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2642550/oil-up-2-on-mine-strikes-in-hormuz",
+      "score": -0.3612,
+      "label": "Negative"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "Pakistan, Oman eye long-term oil partnership",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2641942/pakistan-oman-eye-long-term-oil-partnership",
+      "score": 0.0,
+      "label": "Neutral"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "Oil slips despite ME tanker attacks",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2644438/oil-slips-despite-me-tanker-attacks",
+      "score": 0.3412,
+      "label": "Positive"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "TDAP to hold expo in Bangladesh",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2643787/tdap-to-hold-expo-in-bangladesh",
+      "score": 0.0,
+      "label": "Neutral"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "Türkiye seeks deeper mining ties",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2640183/turkiye-seeks-deeper-mining-ties",
+      "score": 0.0,
+      "label": "Neutral"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "Millions of Spaniards stage general strike",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2639812/millions-of-spaniards-stage-general-strike",
+      "score": -0.3818,
+      "label": "Negative"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "Hyderabad Kingsmen sign Mitchell Marsh for PSL 12Updated 3 hours ago",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2645567/hyderabad-kingsmen-sign-mitchell-marsh-for-psl-12",
+      "score": 0.0,
+      "label": "Neutral"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "Pakistan reach knockout stage of World Team Squash ChampionshipUpdated 3 hours ago",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2645568/pakistan-reach-knockout-stage-of-world-team-squash-championship",
+      "score": 0.0258,
+      "label": "Neutral"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "Hasnain leads Pakistan Under-19 chargeUpdated 4 hours ago",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2645563/hasnain-leads-pakistans-charge",
+      "score": 0.0,
+      "label": "Neutral"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "Pakistan's consistent support for Palestine in a divided worldUpdated May 16, 2026",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2608498/pakistans-consistent-support-for-palestine-in-a-divided-world",
+      "score": 0.4019,
+      "label": "Positive"
+    },
+    {
+      "source": "Express Tribune",
+      "title": "Muzaffarabad rally: A show of strength or a sign of PTI’s declining public pull?Updated Apr 25, 2026",
+      "summary": "",
+      "link": "https://tribune.com.pk/story/2604760/muzaffarabad-rally-a-show-of-strength-or-a-sign-of-ptis-declining-public-pull",
+      "score": 0.7579,
+      "label": "Positive"
+    }
+  ]
+}
